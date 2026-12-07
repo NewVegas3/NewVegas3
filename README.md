@@ -1,17 +1,22 @@
 <h1 align="center">Hi, I'm Yaroslav 👋</h1>
-<h3 align="center">Java Backend Developer | Data Scientist</h3>
+<h3 align="center">Java Backend Developer · Data Scientist</h3>
+<p align="center">Building backend services and bringing ML models into production</p>
 
 <p align="center">
   <a href="mailto:olddwarf3@gmail.com"><img src="https://img.shields.io/badge/Email-olddwarf3@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <img src="https://img.shields.io/badge/Open_to-Remote_%7C_Relocation-2ea44f?style=for-the-badge"/>
 </p>
 
 ---
 
 ### 🧑‍💻 About me
-- 💼 Backend developer working with Java, Python and React
-- 📈 Data Scientist: data analysis, machine learning, building and deploying ML models
-- 🔗 I enjoy connecting both worlds: bringing ML models into production-ready backend services
-- 📫 Open to job offers and interesting projects
+I'm a backend developer who also works as a data scientist. Most of my work sits where the two meet:
+I train and evaluate models, then ship them as reliable, tested backend services.
+
+- 💼 **Backend:** REST APIs and services on Java / Spring Boot, relational data modeling, containerized deployments
+- 📈 **Data Science:** data analysis, feature engineering, classical ML and deep learning, model evaluation
+- 🔗 **ML in production:** wrapping models into services, integrating them with business logic and databases
+- 🖥 **Frontend when needed:** React interfaces for internal tools and dashboards
 
 ### 🛠 Backend
 <p>
@@ -36,15 +41,14 @@
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
 </p>
 
-### 🔒 Projects
-Most of my commercial work lives in **private repositories under NDA**, so it can't be shown here.
-Happy to discuss my experience, architecture decisions and results in a personal conversation.
+### 💼 What I work on
+Most of my commercial work is in **private repositories under NDA**, so it isn't shown here. In general terms:
 
-### 📈 GitHub Stats
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=NewVegas3&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NewVegas3&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=NewVegas3&theme=tokyonight&hide_border=true"/>
-</p>
+- **Backend services** — designing and building REST APIs with Spring Boot and Hibernate on PostgreSQL, covered with JUnit 5 tests and packaged with Docker
+- **Machine learning** — taking a task from raw data to a working model: cleaning, analysis, feature engineering, training and validation with scikit-learn and PyTorch
+- **ML integration** — exposing trained models to other systems through backend APIs so they can be used in real business processes
+
+Happy to talk through architecture decisions, trade-offs and results in a personal conversation.
+
+### 🤝 Let's connect
+📫 Open to job offers and interesting projects — the fastest way to reach me is [email](mailto:olddwarf3@gmail.com).
